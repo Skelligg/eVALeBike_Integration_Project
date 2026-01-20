@@ -1,3 +1,7 @@
+# Project Description
+
+A cloud-based web application for e-bike diagnostics, integrating machine learning, Power BI, and data warehousing. The project leverages JPA, REST API, Spring Security, Thymeleaf, JavaScript with a layered architecture, and is deployed in Docker on Azure. 
+
 # Team Members
 - Philipe Souza
 - Michael Lukyanov
@@ -35,3 +39,4 @@
 
 ## ApplicationProperties 
 - server.port=8080
+
